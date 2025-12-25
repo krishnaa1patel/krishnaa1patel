@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Krishna 👋
 
-<!--
-**krishnaa1patel/krishnaa1patel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👩‍💻 About Me
+I’m a Computer Science student at the University of Texas at Dallas with a strong interest in backend development, data-driven systems, and building real-world applications. I enjoy working on projects where technology directly supports people, organizations, and decision-making. I learn best by building, iterating, and solving practical problems.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured Projects
+
+### 🔹 Donor & Grant Tracker (Nonprofit Project)
+- Worked with a **team of five** to develop a donor and grant tracking system for the **McKinney Public Library Foundation**
+- Designed and implemented backend **API endpoints** to compute total donations, donors, and grants
+- Built **dashboard-ready APIs** to replace hardcoded frontend values with live data
+- Worked with **Prisma and SQLite** for database schema design and data querying
+- Integrated backend logic with a **Vue-based frontend**
+- Served as the **project partner liaison**, coordinating requirements and updates with the foundation and team members
+
+---
+
+
+## 🛠 Tech Stack
+- **Languages:** Python, C++, JavaScript
+- **Frontend:** Vue.js
+- **Backend:** Node.js, FastAPI
+- **Databases:** SQLite, Prisma, MySQL
+- **Tools:** Git, GitHub, Power BI
+
+---
+
+## 📫 Let’s Connect
+- LinkedIn: linkedin.com/in/krishnaapatel1
+- Email: krishnapatel.workspace@gmail.com
