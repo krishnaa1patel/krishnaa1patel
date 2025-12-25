@@ -8,6 +8,7 @@ I’m a Computer Science student at the University of Texas at Dallas with a str
 ## 🚀 Featured Projects
 
 ### 🔹 Donor & Grant Tracker (Nonprofit Project)
+[View Repository](https://github.com/krishnaa1patel/mckinney-library-foundation)
 - Worked with a **team of five** to develop a donor and grant tracking system for the **McKinney Public Library Foundation**
 - Designed and implemented backend **API endpoints** to compute total donations, donors, and grants
 - Built **dashboard-ready APIs** to replace hardcoded frontend values with live data
