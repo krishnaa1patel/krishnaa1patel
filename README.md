@@ -16,6 +16,15 @@ I’m a Computer Science student at the University of Texas at Dallas with a str
 - Integrated backend logic with a **Vue-based frontend**
 - Served as the **project partner liaison**, coordinating requirements and updates with the foundation and team members
 
+    🔹 Personal Expense Analyzer (Data Analysis Project)
+[View Repository](https://github.com/krishnaa1patel/personal-expense-analyzer)
+- Built a Python-based financial analysis tool to assess personal financial health using transaction-level data
+- Implemented core financial metrics including cash flow, savings ratio, and monthly trend analysis
+- Designed behavioral indicators such as a Spending Consistency Score to evaluate spending stability over time
+- Identified financial risk periods by flagging low savings efficiency months and high expense outliers
+- Focused on logic-driven analysis and human-readable insights rather than visual dashboards
+- Emphasized interpretability and reasoning to distinguish healthy, unstable, and risky financial behavior
+
 ---
 
 
