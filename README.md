@@ -16,6 +16,14 @@ I’m a Computer Science student at the University of Texas at Dallas with a str
 - Integrated backend logic with a **Vue-based frontend**
 - Served as the **project partner liaison**, coordinating requirements and updates with the foundation and team members
 
+🔹 **Water Quality Measurement Instrument (Hardware + Data Project)**
+[View Repository](https://github.com/UTDallasEPICS/Kellerman-Water-instrument-)
+- Developed **Python code on a Raspberry Pi** for a portable instrument that flags unsafe water in the field
+- Read **five sensors** (pH, ORP, TDS, conductivity, temperature) with **voltage-to-measurement conversion** and calibration functions
+- Built a **SQLite data layer** with indexed queries, case-insensitive search, schema migration, and duplicate-checked CSV import
+- Stored and organized readings by **settlement and location** to help identify where water quality is worst
+- Diagnosed faulty temperature and ORP readings with a teammate, tracing them to **swapped cables**, and tested the application on the instrument
+
 🔹 **Personal Expense Analyzer (Data Analysis Project)**
 [View Repository](https://github.com/krishnaa1patel/personal-expense-analyzer)
 - Built a **Python-based financial analysis tool** to assess personal financial health using transaction-level data
@@ -28,11 +36,12 @@ I’m a Computer Science student at the University of Texas at Dallas with a str
 ---
 
 ## 🛠 Tech Stack
-- **Languages:** Python, C++, JavaScript
-- **Frontend:** Vue.js
-- **Backend:** Node.js, FastAPI
-- **Databases:** SQLite, Prisma, MySQL
-- **Tools:** Git, GitHub, Power BI
+- **Languages:** Python, C++, JavaScript, SQL, HTML
+- **Frontend:** Vue.js, Nuxt.js
+- **Backend:** Node.js, FastAPI, REST APIs
+- **Databases:** SQLite, MySQL, Prisma ORM
+- **Hardware & Systems:** Raspberry Pi, Linux, sensor data acquisition
+- **Tools:** Git, GitHub, Git Bash, Figma, Power BI
 
 ---
 
